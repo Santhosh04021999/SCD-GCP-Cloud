@@ -1,0 +1,13 @@
+customer_id,first_name,last_name,email,phone,address,city,state,zip,country,loyalty_points,created_at,updated_at
+1,Jon,Doe,john.doe@example.com,1234567890,123 Main St,New York,NY,10001,USA,120,2024-01-10,2024-01-13
+2,Jack,Smith,jane.smith@example.com,9876543210,456 Park Ave,Boston,MA,02118,USA,200,2024-01-12,2024-01-13
+3,Mic,Johnson,michael.j@example.com,5551234567,789 Broadway,Chicago,IL,60601,USA,90,2024-01-14,2024-01-23
+4,Emi,Davis,emily.d@example.com,4449876543,321 Market St,San Francisco,CA,94105,USA,300,2024-01-16,2024-01-23
+5,Dani,Williams,daniel.w@example.com,3335557777,654 Elm St,Austin,TX,73301,USA,150,2024-01-18,2024-01-23
+6,Steve,Burns,steven.burns@example.com,0821622267,175 Benjamin Turnpike Suite 815,New Justinbury,CO,27680,USA,406,2024-04-15,2025-07-13
+7,Reb,Cross,rebecca.cross@example.com,2549988428,772 Reed Vista Apt. 187,Rodneyside,CO,48755,USA,309,2024-03-09,2024-10-23
+8,Richa,Alexander,richard.alexander@example.com,6564261569,8798 Berry Gardens Apt. 987,Lake Laura,AZ,73807,USA,347,2024-04-10,2025-05-23
+9,Timo,Byrd,timothy.byrd@example.com,6133131051,866 Collins Passage Suite 690,Dennisfort,AZ,94690,USA,459,2024-01-28,2024-09-21
+10,Jenni,Hancock,jennifer.hancock@example.com,7276307665,7360 Christian Terrace Suite 170,New Mario,FL,11797,USA,71,2023-10-31,2025-02-01
+61,Timofd,Byrded,timothey.byrd@example.com,6122131051,866 Collins Passage Suite 690,Dennisfort,AZ,94690,USA,459,2024-01-28,2024-09-21
+72,Jen,cock,jen.cock@example.com,7276307665,7360 Christian Terrace Suite 170,New Mario,FL,11797,USA,71,2023-10-31,2025-02-01

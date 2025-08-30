@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,phone,address,city,state,zip,country,loyalty_points,created_at,updated_at
+1,John,Doe,john.doe@example.com,1234567890,123 Main St,New York,NY,10001,USA,120,2024-01-10,2024-01-15
+2,Jane,Smith,jane.smith@example.com,9876543210,456 Park Ave,Boston,MA,02118,USA,200,2024-01-12,2024-01-18
+3,Michael,Johnson,michael.j@example.com,5551234567,789 Broadway,Chicago,IL,60601,USA,90,2024-01-14,2024-01-20
+4,Emily,Davis,emily.d@example.com,4449876543,321 Market St,San Francisco,CA,94105,USA,300,2024-01-16,2024-01-22
+5,Daniel,Williams,daniel.w@example.com,3335557777,654 Elm St,Austin,TX,73301,USA,150,2024-01-18,2024-01-25
+6,Steven,Burns,steven.burns@example.com,0821622267,175 Benjamin Turnpike Suite 815,New Justinbury,CO,27680,USA,406,2024-04-15,2025-07-10
+7,Rebecca,Cross,rebecca.cross@example.com,2549988428,772 Reed Vista Apt. 187,Rodneyside,CO,48755,USA,309,2024-03-09,2024-10-22
+8,Richard,Alexander,richard.alexander@example.com,6564261569,8798 Berry Gardens Apt. 987,Lake Laura,AZ,73807,USA,347,2024-04-10,2025-05-13
+9,Timothy,Byrd,timothy.byrd@example.com,6133131051,866 Collins Passage Suite 690,Dennisfort,AZ,94690,USA,459,2024-01-28,2024-09-25
+10,Jennifer,Hancock,jennifer.hancock@example.com,7276307665,7360 Christian Terrace Suite 170,New Mario,FL,11797,USA,71,2023-10-31,2025-02-05
+11,Sean,Acosta,sean.acosta@example.com,6486934107,68278 Scott Junctions,Juliaton,LA,66673,USA,459,2024-06-04,2024-11-14
+12,Maria,Baldwin,maria.baldwin@example.com,7359952116,3381 Edwards Place,Port Jeremy,WA,68075,USA,118,2024-07-20,2025-04-18
+13,Gregory,Moore,gregory.moore@example.com,1441830158,93398 Carroll Via Suite 929,Bakerview,NJ,91031,USA,118,2024-03-28,2025-03-24
+14,David,Sanders,david.sanders@example.com,6783804053,63362 Brown Cove,West Benjamin,OR,72249,USA,270,2023-12-23,2025-06-03
+15,Christian,Erickson,christian.erickson@example.com,4157450563,118 Hampton Flat,West Gabrielle,ND,44439,USA,127,2024-08-24,2025-04-05
+16,Richard,Jones,richard.jones@example.com,6130352175,0540 Erin Stream,Dustinmouth,SC,48694,USA,313,2024-07-30,2024-08-31
+17,Kara,Baker,kara.baker@example.com,5490541945,7652 Gomez Villages Apt. 247,Stanleymouth,DE,08461,USA,308,2024-03-06,2025-06-17
+18,Valerie,Nelson,valerie.nelson@example.com,9146278876,6416 Kramer Road,Valeriestad,PA,19492,USA,76,2023-12-31,2025-05-28
+19,Barbara,Carter,barbara.carter@example.com,0276380831,191 Kimberly Station Apt. 091,New Joanne,CO,56684,USA,79,2023-11-23,2024-10-22
+20,Angela,Henderson,angela.henderson@example.com,7181875789,14831 Davis Place,North Marc,IA,74560,USA,335,2024-08-06,2025-04-30
+21,Brianna,Hansen,brianna.hansen@example.com,4044906779,1658 White Port,West Alyssastad,WA,70752,USA,86,2023-11-27,2024-09-23
+22,Rachel,Brooks,rachel.brooks@example.com,9616221376,501 Michael Fort,Thomasfort,WA,18029,USA,350,2024-08-09,2025-07-04
+23,Christopher,Haney,christopher.haney@example.com,5903460209,2798 Nancy Skyway Apt. 208,Desireemouth,WI,30277,USA,330,2023-08-31,2025-04-26
+24,Martha,Mendoza,martha.mendoza@example.com,0291788508,287 Moreno Ford,Grantfurt,ID,52267,USA,337,2024-07-24,2024-09-23
+25,Amy,Navarro,amy.navarro@example.com,1675164375,761 Nguyen Point Suite 365,Hollandville,SD,38903,USA,417,2023-12-08,2024-10-11
+26,Timothy,Hicks,timothy.hicks@example.com,0651214433,0336 Ray Walk Suite 467,Port Robert,DE,27425,USA,320,2024-02-04,2025-06-10
+27,Kathy,Mendez,kathy.mendez@example.com,1400543362,79763 Brian Well,North Brianport,NM,79595,USA,341,2023-10-13,2025-02-08
+28,Marcus,Aguilar,marcus.aguilar@example.com,2311551376,859 Dixon Shore Suite 610,Williamsside,CA,37552,USA,433,2023-10-04,2024-09-29
+29,Sharon,Kline,sharon.kline@example.com,0797953777,50550 Pam Ramp Suite 423,Rhondaville,OK,20216,USA,116,2024-07-21,2025-02-13
+30,Mark,Rodriguez,mark.rodriguez@example.com,8614872583,42036 Jeffrey Terrace,Kelseyborough,ME,96997,USA,190,2024-08-26,2025-08-23
+31,Andrea,Wallace,andrea.wallace@example.com,2806314729,244 John Centers,Mejiaville,NM,97620,USA,400,2024-01-21,2024-09-22
+32,Joyce,Garrett,joyce.garrett@example.com,3716660557,6687 Obrien Haven,North Jamesmouth,LA,17881,USA,140,2023-10-26,2025-05-24
+33,Phillip,Taylor,phillip.taylor@example.com,7919011998,1842 Frazier Overpass Suite 436,Matthewsport,ND,50335,USA,109,2024-01-08,2025-03-02
+34,Kathy,Thomas,kathy.thomas@example.com,0085733379,0790 Lewis Landing,South Jason,MS,80577,USA,148,2024-05-04,2025-07-01
+35,Crystal,Thomas,crystal.thomas@example.com,1901335975,45184 Holly Wall,East Daltonburgh,AZ,38613,USA,310,2024-08-19,2025-01-18
+36,Allison,Duncan,allison.duncan@example.com,8351418436,77647 Lane Meadows Apt. 382,Port Allison,MO,61582,USA,220,2023-11-17,2025-03-29
+37,Dennis,Glover,dennis.glover@example.com,4334757652,55542 Anthony Points Apt. 278,Mooreshire,SC,18691,USA,435,2024-06-05,2024-11-14
+38,Karen,Cline,karen.cline@example.com,3653611077,8096 Matthew Glen Apt. 341,Cheyennemouth,MD,85555,USA,406,2023-08-30,2024-12-05
+39,Allison,Zuniga,allison.zuniga@example.com,3501321058,1920 Benjamin Coves Apt. 484,Alexanderport,NV,55412,USA,90,2024-06-02,2024-09-05
+40,Holly,Shaw,holly.shaw@example.com,5933388273,7590 Black View Suite 401,Port Jennifer,KY,19120,USA,165,2024-02-18,2025-06-25
+41,Jennifer,Burke,jennifer.burke@example.com,8203199256,9601 Martin Lights,South Robertofurt,NM,47722,USA,386,2023-11-04,2025-03-25
+42,Walter,Allison,walter.allison@example.com,0182098036,8708 Eric Landing,Sandovalfurt,RI,77574,USA,365,2023-09-04,2025-05-04
+43,Gregg,Williams,gregg.williams@example.com,6018690645,56347 Brian Manors Suite 617,Port Seanfort,WA,63547,USA,379,2024-01-21,2025-08-22
+44,Nicholas,Fitzpatrick,nicholas.fitzpatrick@example.com,0067348363,893 Douglas Pass Suite 286,Maryfort,ME,35338,USA,143,2024-05-26,2024-09-25
+45,Cindy,Avery,cindy.avery@example.com,8943784948,2318 John Park,Hansonfort,TX,01393,USA,347,2024-03-12,2024-09-08
+46,Jennifer,Nichols,jennifer.nichols@example.com,2423812167,89109 Morris Freeway Suite 029,Cindyburgh,TX,17846,USA,151,2023-09-22,2024-11-15
+47,Andrew,Meyers,andrew.meyers@example.com,1420939617,8440 Ashley Burg Suite 575,North Brittany,PA,59661,USA,171,2024-06-13,2025-07-05
+48,Leah,Hudson,leah.hudson@example.com,2495246895,381 Debbie Keys Apt. 926,North Kathy,CA,43863,USA,180,2023-11-03,2024-10-15
+49,Michael,Robinson,michael.robinson@example.com,5902532349,1035 Linda Rest,Charleneville,NE,13833,USA,456,2023-11-05,2025-05-15
+50,Robert,Wilkinson,robert.wilkinson@example.com,7996014053,3808 Brandon Parkways Apt. 151,Taylorfort,ID,66226,USA,400,2024-05-19,2025-03-29
